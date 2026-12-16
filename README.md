@@ -2,7 +2,7 @@
 
 <a href="https://deals.gostudio.ai"><img src="assets/brand/gostudio-logo.jpg" width="320" alt="GoStudio.ai"></a>
 
-# Curated Black Friday & Cyber Monday Deals 2026
+# Awesome Curated SaaS Deals 2026: Black Friday, Cyber Monday & Holiday Deals
 
 Hand-checked Black Friday, Cyber Monday & holiday deals on SaaS, AI tools, Mac apps, developer tools, design assets and courses
 
@@ -994,8 +994,8 @@ _Free credits, free plans, giveaways_
 
 Listing is free. Pick one:
 
-1. 🔁 **Pull request:** [edit the README](https://github.com/gostudio-ai/Curated-Black-Friday-Cyber-Monday-Deals/edit/main/README.md), add one line at the **end** of the right category, then open a pull request. Pick the category by what the product does.
-2. 📝 **Issue form:** [open a "Submit a deal" issue](https://github.com/gostudio-ai/Curated-Black-Friday-Cyber-Monday-Deals/issues/new?template=submit-deal.yml) and we add it for you.
+1. 🔁 **Pull request:** [edit the README](https://github.com/gostudio-ai/awesome-curated-saas-deals/edit/main/README.md), add one line at the **end** of the right category, then open a pull request. Pick the category by what the product does.
+2. 📝 **Issue form:** [open a "Submit a deal" issue](https://github.com/gostudio-ai/awesome-curated-saas-deals/issues/new?template=submit-deal.yml) and we add it for you.
 3. 🌐 **Website:** submit at [deals.gostudio.ai/submit](https://deals.gostudio.ai/submit). Deals added there are added here too.
 
 <details>
